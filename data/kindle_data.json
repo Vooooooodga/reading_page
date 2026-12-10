@@ -149,12 +149,7 @@
     "2026-12-08"
   ],
   "current_daily_streak": {
-    "duration": 1,
-    "readingMarketplace": 1,
-    "utcEndTime": "2026-12-08T08:00:00.000Z",
-    "start": "2026-12-08T00:00:00.000Z",
-    "end": "2026-12-08T00:00:00.000Z",
-    "ttl": 1796813917
+    "duration": 0
   },
   "longest_daily_streak": {
     "duration": 62,
@@ -169,7 +164,7 @@
     "utcEndTime": "2026-12-08T08:00:00.000Z",
     "start": "2026-12-08T00:00:00.000Z",
     "end": "2026-12-08T00:00:00.000Z",
-    "ttl": 1796813917
+    "ttl": 1796911935
   },
   "longest_weekly_streak": {
     "duration": 28,
@@ -292,35 +287,35 @@
   "preferences": null,
   "urcGatingWeblabTreatment": "T1",
   "achievements_data": {
-    "daysLeftInCurrentChallenge": 22,
+    "daysLeftInCurrentChallenge": 21,
     "totalAvailableAchievements": 15,
     "totalEarnedAchievements": 2,
     "achievementsDisplayAttributes": [
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_HeadStart_cd65787c-fd83-3d0d-9dda-99be74a0da68.png",
         "quantity": 1,
-        "title": "Head Start",
+        "title": "良好开端",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": true
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_GoldReader_ac8cd0df-960b-3141-8675-e87eac63b93f.png",
         "quantity": 0,
-        "title": "Gold Reader",
+        "title": "金牌读者",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_SilverReader_71f910a5-b211-3544-967a-3fc78c94e6de.png",
         "quantity": 0,
-        "title": "Silver Reader",
+        "title": "银牌读者",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       },
       {
         "imageUrl": "https://m.media-amazon.com/images/G/01/RC/KindleAchievements2026FallChallenge_Bibliophile_594da21e-a9a0-3027-8cb1-b02b0a0ee2e6.png",
         "quantity": 0,
-        "title": "Bibliophile",
+        "title": "藏书家",
         "isUnrevealedMysteryAchievement": false,
         "hasLevel": false
       }
